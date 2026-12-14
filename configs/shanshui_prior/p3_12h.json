@@ -1,0 +1,19 @@
+{
+  "run_id": "p3_12h_final",
+  "shanshui_root": "/root/Workspace/ShanShui",
+  "p0_run_dir": "runs/shanshui_prior/p0_20261213",
+  "p1_run_dir": "runs/shanshui_prior/p1_24h_20261213",
+  "p2_run_dir": "runs/shanshui_prior/p2_12h_20261213",
+  "output_root": "runs/shanshui_prior/p3_12h_final",
+  "studio_dir": "studio_v3",
+  "qwen_model_dir": "/root/Workspace/models/Qwen-Image-2.1",
+  "qwen_python": "/opt/conda/envs/3dtex/bin/python",
+  "vlm_model_gguf": "P0_data/meta/vlm_weights/Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "vlm_mmproj_gguf": "P0_data/meta/vlm_weights/mmproj-Qwen3VL-8B-Instruct-F16.gguf",
+  "llama_server_bin": "/root/Workspace/llama.cpp/build/bin/llama-server",
+  "seed": 20261213,
+  "qwen_steps": 20,
+  "qwen_cfg_scale": 4.0,
+  "qwen_output_resolution": 512,
+  "wall_budget_hours": 12.0
+}

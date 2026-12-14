@@ -49,6 +49,7 @@ class QwenBranchAdapter:
         fork_step: int | None = None,
         spatial_gate_2d: np.ndarray | None = None,
         semantic_cache_key: str | None = None,
+        bridge_sigma_start: float | None = None,
     ) -> tuple[Image.Image, dict[str, Any]]:
         pipe = self.pipe
         device = next(pipe.transformer.parameters()).device
@@ -122,8 +123,15 @@ class QwenBranchAdapter:
             spa_vaes, 1, pipe.transformer.config.in_channels, height, width, prompt_embeds.dtype, device, gen, None
         )
 
+        sig_start = 1.0
+        if bridge_sigma_start is not None and 0.05 < float(bridge_sigma_start) < 1.0:
+            if input_images_latents is not None and input_images_latents.shape[1] >= latents.shape[1]:
+                sig_start = float(bridge_sigma_start)
+                z_draft = input_images_latents[:, : latents.shape[1], :]
+                latents = (1.0 - sig_start) * z_draft + sig_start * latents
+
         img_shapes = [[*[(1, h // pipe.vae_scale_factor, w // pipe.vae_scale_factor) for w, h in spa_sizes], (1, height // pipe.vae_scale_factor, width // pipe.vae_scale_factor)]]
-        sigmas = np.linspace(1.0, 1.0 / steps, steps)
+        sigmas = np.linspace(sig_start, 1.0 / max(steps, 20), steps)
         mu = calculate_shift(
             latents.shape[1],
             pipe.scheduler.config.get("base_image_seq_len", 256),
@@ -253,6 +261,7 @@ def compute_task_config_hash(t: dict[str, Any]) -> str:
         "schedule_knots": t.get("schedule_knots"),
         "fork_step": t.get("fork_step"),
         "spatial_gate_path": t.get("spatial_gate_path"),
+        "bridge_sigma_start": t.get("bridge_sigma_start"),
     }
     raw = json.dumps(key_obj, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
@@ -416,6 +425,7 @@ def run_qwen_batch(model_dir: str, tasks_jsonl: str, results_jsonl: str) -> None
                 fork_step=t.get("fork_step"),
                 spatial_gate_2d=gate_2d,
                 semantic_cache_key=sem_key,
+                bridge_sigma_start=t.get("bridge_sigma_start"),
             )
             pil_out.save(out_p)
             pil_out.save(cached_png)
