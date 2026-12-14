@@ -1,0 +1,5 @@
+arm,q_art,q_rel,s_rel
+fixed,3.8056,3.1092,0.7707
+prior_cheap,3.8333,3.1944,0.7683
+prior_helios,3.8333,3.1472,0.772
+random,3.8056,3.0917,0.7823

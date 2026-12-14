@@ -1,0 +1,5 @@
+probe,n_samples,n_features,gate1_within_arm_rho,gate2_loao_rho,gate3_lso_rho
+P2_Probe1_Regional,96,7,0.7501,0.734,0.6981
+P2_Probe2_HFSep,96,4,0.8294,0.8339,0.8171
+P2_Probe3_Manifold,96,2,0.2065,0.3953,0.2202
+P2_All_Explicit,96,7,0.7018,0.7628,0.6814

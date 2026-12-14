@@ -1,0 +1,116 @@
+{
+  "note": "G3-VLM pre-screening using blind AB/BA Qwen3VL-8B-Instruct; human pilot pending.",
+  "total_pairs": 756,
+  "decided_pairs": 451,
+  "tie_rate": 0.4034,
+  "models": {
+    "M0_baseline": {
+      "pair_acc": 0.878,
+      "ci_95": [
+        0.8461,
+        0.9052
+      ],
+      "roc_auc": 0.9607
+    },
+    "M1_priors": {
+      "pair_acc": 0.8869,
+      "ci_95": [
+        0.8493,
+        0.9212
+      ],
+      "roc_auc": 0.9591
+    },
+    "M2_combined": {
+      "pair_acc": 0.8891,
+      "ci_95": [
+        0.8508,
+        0.9209
+      ],
+      "roc_auc": 0.9629
+    }
+  },
+  "delta_M2_minus_M0": {
+    "mean_diff": 0.0111,
+    "ci_95": [
+      -0.011,
+      0.0342
+    ]
+  },
+  "top_single_features": [
+    {
+      "feature": "v_coverage",
+      "spearman_rho": 0.7461,
+      "p_value": 0.0
+    },
+    {
+      "feature": "v_ratio",
+      "spearman_rho": 0.7461,
+      "p_value": 0.0
+    },
+    {
+      "feature": "f_coverage",
+      "spearman_rho": -0.7429,
+      "p_value": 0.0
+    },
+    {
+      "feature": "paper_uncertainty",
+      "spearman_rho": -0.72,
+      "p_value": 0.0
+    },
+    {
+      "feature": "v_e_v",
+      "spearman_rho": -0.6939,
+      "p_value": 0.0
+    },
+    {
+      "feature": "v_contrast_log",
+      "spearman_rho": 0.6727,
+      "p_value": 0.0
+    },
+    {
+      "feature": "a_highfreq_ratio",
+      "spearman_rho": 0.6468,
+      "p_value": 0.0
+    },
+    {
+      "feature": "y_paper",
+      "spearman_rho": 0.6432,
+      "p_value": 0.0
+    },
+    {
+      "feature": "i_wash_transition_width",
+      "spearman_rho": -0.617,
+      "p_value": 0.0
+    },
+    {
+      "feature": "i_dry_wet_ratio",
+      "spearman_rho": 0.6125,
+      "p_value": 0.0
+    },
+    {
+      "feature": "v_spatial_entropy_4x4",
+      "spearman_rho": 0.5896,
+      "p_value": 0.0
+    },
+    {
+      "feature": "m_coverage",
+      "spearman_rho": -0.5853,
+      "p_value": 0.0
+    },
+    {
+      "feature": "i_opt_density_mean",
+      "spearman_rho": -0.5524,
+      "p_value": 0.0
+    },
+    {
+      "feature": "c_focus_concentration",
+      "spearman_rho": 0.5329,
+      "p_value": 0.0
+    },
+    {
+      "feature": "i_opt_density_iqr",
+      "spearman_rho": -0.4995,
+      "p_value": 0.0
+    }
+  ]
+}

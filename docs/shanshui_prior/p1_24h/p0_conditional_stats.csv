@@ -1,0 +1,17 @@
+subset,feature,n,spearman_raw,spearman_within_source_style,spearman_within_arm,p_within_arm
+all_7_arms,v_ratio,252,0.5504,0.6602,0.2488,7e-05
+all_7_arms,v_contrast_log,252,0.6509,0.6718,0.4738,0.0
+all_7_arms,v_spatial_entropy_4x4,252,0.4196,0.5119,0.2422,0.0001
+all_7_arms,i_opt_density_iqr,252,-0.1971,-0.3844,0.1539,0.01446
+all_7_arms,b_stroke_continuity,252,0.3494,0.037,0.4337,0.0
+all_7_arms,b_dir_anisotropy,252,-0.3337,-0.2025,-0.4546,0.0
+all_7_arms,a1_struct_s,252,-0.6172,-0.7019,-0.2834,0.0
+all_7_arms,a1_highfreq_r,252,-0.5737,-0.6971,-0.2863,0.0
+qwen_Q0_Q3,v_ratio,144,0.169,0.1413,0.1456,0.08164
+qwen_Q0_Q3,v_contrast_log,144,0.5546,0.2469,0.5498,0.0
+qwen_Q0_Q3,v_spatial_entropy_4x4,144,0.2943,0.1203,0.2709,0.00102
+qwen_Q0_Q3,i_opt_density_iqr,144,0.5056,0.2011,0.438,0.0
+qwen_Q0_Q3,b_stroke_continuity,144,0.6361,0.0883,0.57,0.0
+qwen_Q0_Q3,b_dir_anisotropy,144,-0.6627,-0.0805,-0.6479,0.0
+qwen_Q0_Q3,a1_struct_s,144,-0.1043,-0.1758,-0.0355,0.67247
+qwen_Q0_Q3,a1_highfreq_r,144,-0.0381,-0.0722,0.0006,0.99385

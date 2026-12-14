@@ -1,0 +1,5 @@
+arm,s_rel,r_inherit,p1_adj_density_jump,p1_void_complexity
+F0_keep_all,0.7694,-0.0024,0.0179,5.2091
+F1_release_all,0.766,-0.0074,0.0167,5.2469
+F2_keep_anchor,0.7661,-0.007,0.0165,5.2387
+F3_keep_void,0.7643,-0.0066,0.0166,5.1852

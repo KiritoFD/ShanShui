@@ -1,0 +1,43 @@
+{
+  "p0_note": "P0 had 1 seed per task; within-arm same-task multi-seed variance is not available in P0.",
+  "n_merged_items": 252,
+  "n_decided_pairs": 451,
+  "unique_source_clusters": 12,
+  "leave_one_arm_out": {
+    "H0": {
+      "n_test_pairs": 129,
+      "pair_acc": 0.9535,
+      "roc_auc": 1.0
+    },
+    "Q0": {
+      "n_test_pairs": 139,
+      "pair_acc": 0.8705,
+      "roc_auc": 0.9619
+    },
+    "Q1": {
+      "n_test_pairs": 141,
+      "pair_acc": 0.8511,
+      "roc_auc": 0.9213
+    },
+    "Q1_S1": {
+      "n_test_pairs": 117,
+      "pair_acc": 0.9231,
+      "roc_auc": 0.9769
+    },
+    "Q1_S2": {
+      "n_test_pairs": 123,
+      "pair_acc": 1.0,
+      "roc_auc": 1.0
+    },
+    "Q2": {
+      "n_test_pairs": 132,
+      "pair_acc": 0.8258,
+      "roc_auc": 0.9172
+    },
+    "Q3": {
+      "n_test_pairs": 121,
+      "pair_acc": 0.8678,
+      "roc_auc": 0.9439
+    }
+  }
+}

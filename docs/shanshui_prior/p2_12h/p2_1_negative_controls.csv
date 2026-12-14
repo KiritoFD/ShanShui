@@ -1,0 +1,5 @@
+case,p1_adj_density_jump,p2_rb_inherit,p2_cross_scale_ratio
+neg_blur,0.0093,0.7005,0.028
+neg_rand_tex,0.0398,0.9355,0.1094
+neg_warp,0.0264,0.3352,0.0821
+real,0.0266,1.0,0.0918

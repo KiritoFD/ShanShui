@@ -1,0 +1,44 @@
+{
+  "total_assets": 1920,
+  "R_count": 1470,
+  "N_count": 450,
+  "R_raw_rgb_found": 1470,
+  "R_was_grayed_in_v2": 396,
+  "R_raw_is_grayscale": 8,
+  "R_rgb_dups_dropped": 0,
+  "R_group_leak_train_vs_eval": 0,
+  "R_sources": {
+    "clap": 1006,
+    "clpd": 390,
+    "art_style": 7,
+    "wash_trainB": 67
+  },
+  "R_style_splits": {
+    "blue_green": {
+      "R_test": 50,
+      "R_train": 400,
+      "R_val": 40
+    },
+    "ink_wash": {
+      "R_test": 50,
+      "R_train": 400,
+      "R_val": 40
+    },
+    "light_crimson": {
+      "R_test": 50,
+      "R_train": 400,
+      "R_val": 40
+    }
+  },
+  "N_splits": {
+    "T_test": 60,
+    "G_dev": 24,
+    "N_test_reserve": 66,
+    "N_train": 300
+  },
+  "small_sources_image_counts": {
+    "CLPD": 2202,
+    "CUC": 497,
+    "L2I": 2560
+  }
+}
